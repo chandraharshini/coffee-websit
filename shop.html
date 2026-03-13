@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <h1><center>COFFEE HUB</center></h1>
+<title>Shop Coffee</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    text-align:center;
+    background-image: url('https://www.shutterstock.com/image-vector/coffee-plantation-logo-design-template-600nw-2543323159.jpg');
+    background-size: cover;
+    color: blueviolet;
+}
+    
+
+nav{
+    background:black;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+
+.card{
+    display:inline-block;
+    background:white;
+    width:250px;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px gray;
+}
+
+button{
+    padding:10px 20px;
+    background:orange;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+
+<script>
+function addToOrder(coffeeName, price){
+    alert("☕ " + coffeeName + " added to order!\nPrice: ₹" + price);
+    alert("Proceeding to Checkout Page...");
+    window.location.href="checkout.html";
+}
+</script>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="checkout.html">order</a>
+</nav>
+
+<h1>Our Coffees ☕</h1>
+
+<div class="card">
+<h3>Espresso</h3>
+<p>Strong & Classic</p>
+<p>₹120</p>
+<button onclick="addToOrder('Espresso',120)">Add to Order</button>
+</div>
+
+<div class="card">
+<h3>Latte</h3>
+<p>Creamy & Smooth</p>
+<p>₹150</p>
+<button onclick="addToOrder('Latte',150)">Add to Order</button>
+</div>
+
+<div class="card">
+<h3>Cappuccino</h3>
+<p>Frothy & Rich</p>
+<p>₹160</p>
+<button onclick="addToOrder('Cappuccino',160)">Add to Order</button>
+</div>
+
+<div class="card">
+<h3>Cold Coffee</h3>
+<p>Chilled & Sweet</p>
+<p>₹180</p>
+<button onclick="addToOrder('Cold Coffee',180)">Add to Order</button>
+</div>
+
+</body>
+</html>

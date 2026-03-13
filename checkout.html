@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <h1><center>COFFEE HUB</center></h1>
+
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    text-align:center;
+    background-image: url('https://www.shutterstock.com/image-vector/coffee-plantation-logo-design-template-600nw-2543323159.jpg');
+    background-size: cover;
+    color: white;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+    nav {
+    background: rgba(0,0,0,0.7);
+    padding:15px;
+
+}
+
+header {
+    padding:120px 20px;
+}
+
+button {
+    padding:15px 30px;
+    font-size:18px;
+    background: rgb(103, 161, 219);
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color: white;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+</style>
+
+<script>
+function calculateTotal(quantity, price){
+    var subtotal = quantity * price;
+    var tax = 20;
+    return subtotal + tax;
+}
+
+function placeOrder(){
+    var name = prompt("Enter your name:");
+    var quantity = prompt("Enter quantity:");
+    quantity = Number(quantity);
+
+    var price = 150;  // average price
+    var total = calculateTotal(quantity, price);
+
+    alert("🧾 Order Summary\n\nName: " + name +
+          "\nQuantity: " + quantity +
+          "\nTotal Amount: ₹" + total +
+          "\n\nOrder Placed Successfully!");
+}
+</script>
+
+</head>
+
+<body>
+
+
+<body onload="greetUser()">
+
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="checkout.html">Order</a>
+</nav>
+<br><br><br><br><br>
+<button onclick="placeOrder()">Place Order</button>
+
+</body>
+</html>
